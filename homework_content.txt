@@ -1,0 +1,138 @@
+MECH3422 - MODELING AND CONTROL OF DYNAMIC SYSTEMS
+HOMEWORK 1
+Laplace Transform, System Modeling, Block Diagrams, and Response Analysis
+
+Scope: Weeks 1 – 6
+LO: 1, 2, 3, 4
+
+Method: Hand Calculation + MATLAB & Simulink Modeling
+
+Student Name - Surname:
+Student Number:
+
+Date of Submission:
+
+GENERAL INSTRUCTIONS
+1. This homework consists of TWO sections: Section A (Hand Calculation) and Section B
+(MATLAB & Simulink). Section B is the computational modeling and verification of the
+systems derived in Section A.
+2. Section A must be solved entirely by hand (pen or pencil). Printed derivations will not be
+accepted.
+3. Section B requires a MATLAB version not higher than R2025a. Your report must include:
+• Numbered M-file listings with comments.
+• Screenshots of Simulink models.
+• All figures (title, axis labels, legend, grid).
+• Written interpretations and comparisons between hand-calculated and simulated results.
+4. Show ALL intermediate steps. Final answers without derivation will receive zero credit.
+5. Box or underline your final answers in Section A.
+
+SECTION A – HAND CALCULATION (50 Points)
+A1 – Equation of Motion: Spring-Mass-Damper System (12 Points)
+Consider a spring-mass-damper system with the following parameters:
+- Mass: M = 3 kg, Spring: k = 270 N/m, Damping: b = 18 N·s/m
+- Input: External force f (t) applied to the mass.
+- Output: Displacement x(t) measured from static equilibrium.
+1
+
+(a) Draw the free-body diagram (FBD) and apply Newton’s Second Law to derive the equation
+of motion. (5 pts)
+(b) Express the equation in standard second-order form. Identify ωn and ζ. (4 pts)
+1
+Standard form: ẍ + 2ζωn ẋ + ωn2 x = M
+f (t)
+(c) Classify the system (underdamped, critically damped, etc.) and describe the expected free
+response. (3 pts)
+
+A2 – Laplace Transform & Partial Fraction Expansion (15 Points)
+(a) Find L{f (t)} for f (t) = 4e−3t sin(5t) · u(t) using the frequency shifting theorem. (6 pts)
+(b) Find the inverse Laplace transform of the following using partial fractions: (9 pts)
+F (s) =
+
+6s + 10
+s(s2 + 4s + 13)
+
+A3 – Electrical System Modeling & Transfer Function (10 Points)
+A series RLC circuit is driven by a voltage source vin (t). The output is the voltage across the
+capacitor vC (t).
+- R = 8 Ω, L = 0.4 H, C = 50 µF
+Circuit Diagram:
+L = 0.4H
+R = 8Ω
++----(uuu)----[ RRR ]----+
+|
+|
+(~) v_in(t)
+[ C ] v_C(t)
+|
+|
++------------------------+
+(a) Apply Kirchhoff’s Voltage Law (KVL) and write the governing integro-differential equation.
+(5 pts)
+C (s)
+(b) Take the Laplace transform (zero initial conditions) and derive G(s) = VVin
+(s) . (5 pts)
+
+A4 – Block Diagram Reduction (13 Points)
+A feedback control system is represented by the following diagram:
+Block Diagram Layout:
+E(s)
+G1(s)
+G2(s)
+R(s) --->(+)--+------>[ 5/(s+2) ]---->[ 10/(s+5) ]---+---> C(s)
+^
+|
+|
+|
+|
+H(s)
+|
++---|----------[ (s+1)/(s+3) ]--------------+
+( - )
+2
+
+(a) Find the open-loop transfer function L(s) = G1 (s)G2 (s)H(s). (4 pts)
+(b) Derive the closed-loop transfer function T (s) = C(s)
+R(s) and simplify. (5 pts)
+(c) Find the steady-state output c(∞) for a unit step input R(s) = 1/s. (4 pts)
+
+3
+
+SECTION B – MATLAB & SIMULINK (50 Points)
+B1 – Mechanical System Simulation (Verification of A1) (25 Points)
+B1-a) M-File Scripting (10 pts)
+• Use an M-file to define G(s) using the parameters from A1.
+• Plot the unit step response and use stepinfo() to obtain performance metrics.
+• Verify the percent overshoot (%OS) by comparing the MATLAB output with your handcalculated value from A1.
+B1-b) Simulink Modeling (10 pts)
+1
+• Create a Simulink model (.slx) that solves the differential equation ẍ = M
+(f (t) − bẋ − kx)
+using Integrator, Gain, and Sum blocks.
+
+• Input: Step block. Output: Scope and To Workspace blocks.
+• Include a screenshot of your Simulink block diagram and the resulting Scope plot.
+B1-c) Comparison & Analysis (5 pts)
+• Compare the step response obtained from the M-file and the Simulink model. Explain
+why modeling the differential equation directly is useful for observing internal states (like
+velocity).
+B2 – Electrical System Simulation (Verification of A3) (25 Points)
+B2-a) M-File Scripting (10 pts)
+• Use an M-file to define the transfer function G(s) derived in A3.
+• Plot the unit step response and the response to a 1 Hz sinusoidal voltage source using
+lsim.
+• Mark the peak voltage on the step response plot and relate it to the damping ratio ζ calculated in A3.
+B2-b) Simulink Modeling (10 pts)
+• Build a Simulink model using the Transfer Fcn block to represent the system from A3.
+• Use a Mux block to plot both the Input Signal and Output Signal on the same Scope.
+• Include screenshots of the model and the Scope outputs for both step and sine wave inputs.
+B2-c) Parameter Study (5 pts)
+• In Simulink, change the resistance R to 80 Ω (10x increase) and observe the change in the
+Scope.
+• Write 3 sentences explaining how this change affects the oscillations and the settling time,
+referring to the ”damping” of the circuit.
+
+End of Homework – Submit your PDF report including both Hand and Computer work.
+
+4
+
+
