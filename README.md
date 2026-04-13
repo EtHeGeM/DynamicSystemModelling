@@ -1,4 +1,4 @@
-# ControlX Engine - Dinamik Sistem Analiz Platformu
+# Dynamic Engine - Dinamik Sistem Analiz Platformu
 
 Bu proje, kontrol sistemleri analizi için geliştirilmiş profesyonel bir Dashboard uygulamasıdır. Hem geliştirme (dev) modunda çalıştırılabilir hem de tek bir uygulama (.exe / .app) dosyasına dönüştürülebilir.
 
@@ -28,7 +28,7 @@ Projeyi Windows (.exe), Mac (.app) veya Linux için tek bir çalıştırılabili
 python build_app.py
 ```
 
-- **Sonuç**: Derleme bittiğinde `dist/` klasörü içinde **ControlX** isimli çalıştırılabilir dosyanız hazır olacaktır.
+- **Sonuç**: Derleme bittiğinde `dist/` klasörü içinde **Dynamic** isimli çalıştırılabilir dosyanız hazır olacaktır.
 - **Not**: Windows için derleme yapıyorsanız Windows üzerinde, Mac için Mac üzerinde bu komutu çalıştırmanız gerekir.
 
 ---

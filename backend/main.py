@@ -7,7 +7,7 @@ from pathlib import Path
 import os
 from backend.engine import ControlEngine
 
-app = FastAPI(title="ControlX Engine")
+app = FastAPI(title="Dynamic Engine")
 
 # Mount frontend static files
 frontend_path = Path(__file__).parent.parent / "frontend" / "dist"

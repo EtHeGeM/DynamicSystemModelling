@@ -23,7 +23,7 @@ def build():
     command = [
         sys.executable, "-m", "PyInstaller",
         "--onefile",
-        "--name", "ControlX",
+        "--name", "Dynamic",
         "--add-data", f"frontend/dist{separator}frontend/dist",
         "--add-data", f"backend{separator}backend",
         "--collect-all", "control",

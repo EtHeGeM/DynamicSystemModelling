@@ -143,7 +143,7 @@ const App = () => {
             <header style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '3rem' }}>
                 <div>
                     <h1 style={{ fontSize: '2.5rem', letterSpacing: '-0.02em', background: 'linear-gradient(to right, #3b82f6, #10b981)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-                        ControlX Engine
+                        Dynamic Engine
                     </h1>
                     <p style={{ color: '#94a3b8' }}>Real-time Dynamics & Visual Simulation</p>
                 </div>
