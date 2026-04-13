@@ -1,46 +1,41 @@
-# ControlX Engine 🚀
-### Advanced Control Systems Analysis & Verification Dashboard
+# ControlX Engine - Dinamik Sistem Analiz Platformu
 
-ControlX is a professional engineering tool that transforms dry system dynamics calculations into an interactive, visual, and high-performance product. It combines the symbolic power of `SymPy`, the numerical precision of `SciPy/Control`, and a premium `React` dashboard.
+Bu proje, kontrol sistemleri analizi için geliştirilmiş profesyonel bir Dashboard uygulamasıdır. Hem geliştirme (dev) modunda çalıştırılabilir hem de tek bir uygulama (.exe / .app) dosyasına dönüştürülebilir.
 
-## ✨ Features
-- **Real-time Simulation**: Adjust system parameters (Mass, Damping, Stiffness, Resistance, etc.) and see the response update instantly.
-- **Unified Engine**: Single core for Mechanical (Spring-Mass-Damper) and Electrical (RLC) system analysis.
-- **Metric Extraction**: Automated calculation of %Overshoot, Settling Time, Rise Time, and Steady-State value.
-- **Premium UI**: Glassmorphism design with dark mode, interactive Recharts plots, and smooth transitions.
-- **Symbolic Verification**: Automatic LaTeX generation for transfer functions.
+## 🚀 Hızlı Başlatma (Geliştirme Modu)
 
-## 🏗 Project Structure
-- `backend/`: FastAPI server and `ControlEngine` logic.
-- `frontend/`: React-based dashboard (Vite).
-- `run_product.py`: Unified launcher script.
-- `requirements.txt`: Updated Python dependencies.
+Uygulamayı tüm özellikleri ve canlı güncelleme desteğiyle çalıştırmak için:
 
-## 🚀 Quick Start
+1.  **Bağımlılıkları Kurun**:
+    ```bash
+    ./venv/bin/pip install -r requirements.txt
+    cd frontend && npm install && cd ..
+    ```
 
-### 1. Prerequisites
-- Python 3.12+
-- Node.js (for frontend)
-
-### 2. Setup
-Ensure you are in the project root and have your virtual environment active.
-```bash
-./venv/bin/pip install -r requirements.txt
-cd frontend && npm install && cd ..
-```
-
-### 3. Launch the Product
-Run the unified script:
-```bash
-python run_product.py
-```
-- **Dashboard**: [http://localhost:5173](http://localhost:5173)
-- **API Documentation**: [http://localhost:8000/docs](http://localhost:8000/docs)
-
-## 🛠 Tech Stack
-- **Backend**: Python, FastAPI, SymPy, NumPy, SciPy, Control.
-- **Frontend**: React, Vite, Recharts, Lucide Icons, Framer Motion.
-- **Design**: Vanilla CSS with Glassmorphism.
+2.  **Uygulamayı Başlatın**:
+    ```bash
+    python run_product.py
+    ```
+    - **Arayüz**: [http://localhost:5173](http://localhost:5173) adresinden erişebilirsiniz.
 
 ---
-*Developed for MECH3422 - Modeling and Control of Dynamic Systems Verification.*
+
+## 📦 Kendi İşletim Sisteminiz İçin Uygulama Oluşturma (Executable)
+
+Projeyi Windows (.exe), Mac (.app) veya Linux için tek bir çalıştırılabilir dosya haline getirmek isterseniz, ilgili işletim sisteminde şu komutu çalıştırın:
+
+```bash
+python build_app.py
+```
+
+- **Sonuç**: Derleme bittiğinde `dist/` klasörü içinde **ControlX** isimli çalıştırılabilir dosyanız hazır olacaktır.
+- **Not**: Windows için derleme yapıyorsanız Windows üzerinde, Mac için Mac üzerinde bu komutu çalıştırmanız gerekir.
+
+---
+
+## 🛠 Kullanım Notları
+- **Sliderlar**: Parametreleri gerçek zamanlı değiştirmek için sol menüdeki sürgüleri kullanın.
+- **Animasyon**: Damper veya Devre animasyonunu başlatmak için "Play" butonuna basın.
+- **Doğrulama**: Sağ üstteki sekmelerden Mekanik ve Elektriksel sistemler arasında geçiş yapabilirsiniz.
+
+*Geliştirici: [EtHeGeM](https://github.com/EtHeGeM)*

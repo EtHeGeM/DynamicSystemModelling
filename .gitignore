@@ -9,6 +9,7 @@ node_modules/
 frontend/dist/
 .DS_Store
 
-# IDE
-.vscode/
-.idea/
+# PyInstaller
+build/
+dist/
+*.spec
